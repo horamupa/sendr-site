@@ -27,6 +27,7 @@
 
 ## Guides
 
+- [Mass Text Shortcut for iPhone: Build It Step by Step](https://sendrgroupsms.app/mass-text-shortcut-iphone/): Build a mass text shortcut on iPhone that sends each contact a separate message, adds their first name and never starts a group chat.
 - [Invitation Text Message: 20 Invites and RSVP Texts to Copy](https://sendrgroupsms.app/invitation-text-messages/): 20 invitation text messages for birthdays, parties, dinners and weddings, plus RSVP texts and reminders, and how to text everyone without a group chat.
 - [Text Message Templates: 25 Texts to Copy for Any Business](https://sendrgroupsms.app/text-message-templates/): 25 text message templates for reminders, follow-ups, updates, invitations and review requests, plus how to send one to a whole list without a group chat.
 - [How to Send Bulk Messages on WhatsApp the Allowed Way](https://sendrgroupsms.app/whatsapp-bulk-messages/): How to send bulk messages on WhatsApp: broadcast lists, forwarding, groups, the Business Platform and one chat per person, plus what gets accounts banned.

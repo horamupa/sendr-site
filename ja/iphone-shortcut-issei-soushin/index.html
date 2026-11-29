@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>iPhoneのショートカットで一斉送信する方法</title>
+  <meta name="description" content="iPhoneのショートカットで一斉送信する方法。連絡先ごとに別々のメッセージを送り、名前を入れ、グループチャットを作らない手順を解説します。">
+  <link rel="canonical" href="https://sendrgroupsms.app/ja/iphone-shortcut-issei-soushin/">
+  <link rel="alternate" hreflang="en" href="https://sendrgroupsms.app/mass-text-shortcut-iphone/">
+  <link rel="alternate" hreflang="ko" href="https://sendrgroupsms.app/ko/aipon-danchemunja-danchugeo/">
+  <link rel="alternate" hreflang="ru" href="https://sendrgroupsms.app/ru/komanda-iphone-dlya-rassylki-sms/">
+  <link rel="alternate" hreflang="fr" href="https://sendrgroupsms.app/fr/raccourci-iphone-sms-plusieurs-personnes/">
+  <link rel="alternate" hreflang="pt-BR" href="https://sendrgroupsms.app/pt-br/atalho-iphone-mensagem-varios-contatos/">
+  <link rel="alternate" hreflang="es" href="https://sendrgroupsms.app/es/atajo-iphone-mensaje-varios-contactos/">
+  <link rel="alternate" hreflang="ja" href="https://sendrgroupsms.app/ja/iphone-shortcut-issei-soushin/">
+  <link rel="alternate" hreflang="x-default" href="https://sendrgroupsms.app/mass-text-shortcut-iphone/">
+  <meta name="apple-itunes-app" content="app-id=6795597851">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Sendr">
+  <meta property="og:title" content="iPhoneのショートカットで一斉送信する方法">
+  <meta property="og:description" content="iPhoneのショートカットで一斉送信する方法。連絡先ごとに別々のメッセージを送り、名前を入れ、グループチャットを作らない手順を解説します。">
+  <meta property="og:url" content="https://sendrgroupsms.app/ja/iphone-shortcut-issei-soushin/">
+  <meta property="og:image" content="https://sendrgroupsms.app/img/ja/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#1f5cf2">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/css/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "iPhoneのショートカットでメッセージを一斉送信する方法",
+  "description": "iPhoneのショートカットで一斉送信する方法。連絡先ごとに別々のメッセージを送り、名前を入れ、グループチャットを作らない手順を解説します。",
+  "inLanguage": "ja",
+  "datePublished": "2026-11-29",
+  "dateModified": "2026-11-29",
+  "url": "https://sendrgroupsms.app/ja/iphone-shortcut-issei-soushin/",
+  "author": {
+    "@type": "Organization",
+    "name": "Sendr",
+    "url": "https://sendrgroupsms.app/ja/"
+  }
+}
+</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "ショートカットで複数の人に別々にメッセージを送れますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "はい。「メッセージを送信」を「各項目を繰り返す」の中に入れ、宛先を「繰り返し項目」にします。連絡先ごとに1通ずつ送られ、宛先同士は見えません。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ショートカットで一斉送信を予約できますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "はい。決まった時刻にショートカットを実行する個人用オートメーションを作ります。iOS 18では「実行の前に尋ねる」をオフにすると、タップなしで実行されます。その後のiOSでは設定の場所が変わったので、オートメーションの設定を確認してください。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ショートカットの一斉送信はiMessageですか、SMSですか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "手で入力して送るときと同じく、メッセージAppが決めます。iMessageを使う人には青いメッセージ、それ以外の人には自分の番号からSMSが届きます。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ショートカットで何人まで送れますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Appleは上限を公開していません。リストが長いと時間がかかり、SMSはいつもどおり料金プランの対象です。短いテスト用リストから始め、うまくいったら増やしてください。"
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="/ja/"><img src="/img/icon.webp" alt="" width="32" height="32">Sendr</a>
+    <nav class="top-nav" aria-label="ガイド"><a href="/ja/guides/">ガイド</a><a href="/support/">サポート</a></nav>
+    <nav class="langs" aria-label="言語"><a href="/mass-text-shortcut-iphone/" hreflang="en" title="English">EN</a> <a href="/ko/aipon-danchemunja-danchugeo/" hreflang="ko" title="한국어">한국어</a> <a href="/ru/komanda-iphone-dlya-rassylki-sms/" hreflang="ru" title="Русский">RU</a> <a href="/fr/raccourci-iphone-sms-plusieurs-personnes/" hreflang="fr" title="Français">FR</a> <a href="/pt-br/atalho-iphone-mensagem-varios-contatos/" hreflang="pt-BR" title="Português (Brasil)">PT</a> <a href="/es/atajo-iphone-mensaje-varios-contactos/" hreflang="es" title="Español">ES</a> <a href="/ja/iphone-shortcut-issei-soushin/" aria-current="page" hreflang="ja" title="日本語">日本語</a></nav>
+  </header>
+
+  <main class="article">
+  <article>
+    <h1>iPhoneのショートカットでメッセージを一斉送信する方法</h1>
+
+    <p class="lead">iPhoneのショートカットで一斉送信するには、ショートカットAppで繰り返しを作ります。連絡先を選び、「各項目を繰り返す」を追加し、その中に「メッセージを送信」を入れて宛先を「繰り返し項目」にします。すると自分の番号から一人に1通ずつ届き、宛先同士は見えず、グループチャットもできません。5分ほどで作れます。</p>
+
+    <p class="note">最後の項目で紹介するSendrは私たちが開発しています。ショートカット自体は、どのiPhoneにも入っているショートカットAppだけで作れます。</p>
+
+    <div class="table"><table>
+      <thead><tr><th scope="col">作り方</th><th scope="col">メッセージごとの名前</th><th scope="col">送信をタップする人</th><th scope="col">向いている用途</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">1つの「メッセージを送信」に全員</th><td>なし</td><td>自分、1回</td><td>なし：グループができる</td></tr>
+        <tr><th scope="row">繰り返し、実行時に表示オン</th><td>追加すれば可</td><td>自分、一人ずつ</td><td>最初のテスト</td></tr>
+        <tr><th scope="row">繰り返し、実行時に表示オフ</th><td>追加すれば可</td><td>なし</td><td>よく送る短い宛先リスト</td></tr>
+        <tr><th scope="row">一斉送信アプリ</th><td>可</td><td>モードによる</td><td>長いリスト、グループ、送信結果</td></tr>
+      </tbody>
+    </table></div>
+
+    <section>
+      <h2>iPhoneのショートカットで一斉送信を作る方法</h2>
+      <p>ショートカットAppを開いて連絡先を追加し、「メッセージを送信」を「各項目を繰り返す」の中に入れ、宛先を「繰り返し項目」にします。ポイントは繰り返しです。連絡先ごとに送信が1回ずつ実行されるので、グループチャットではなく一人ひとりに別々のメッセージが届きます。まず自分と友人1人で試してください。</p>
+      <ol><li>ショートカットAppを開き、追加ボタンをタップして新規ショートカットを作ります。</li><li>「アクションを追加」をタップし、「連絡先」を検索して宛先を選びます。</li><li>「各項目を繰り返す」を追加します。前の手順の連絡先がそのまま使われます。</li><li>繰り返しの中に「メッセージを送信」を追加し、本文を書いて宛先を「繰り返し項目」にします。</li><li>「メッセージを送信」のオプションを開き、「実行時に表示」をオフにします。</li><li>「完了」をタップしてショートカットを実行します。iOSにメッセージ送信の許可を求められたら許可します。</li></ol>
+      <p>「実行時に表示」をオンのままにすると、一人ごとにメッセージ画面が開き、送信は自分でタップします。時間はかかりますが、送る前に1通ずつ確認できます。</p>
+    </section>
+
+    <section>
+      <h2>一人ひとりの名前を入れる方法</h2>
+      <p>繰り返しの中、「メッセージを送信」の前に連絡先の詳細を取得するアクションを入れ、「名」を選びます。次に、メッセージ本文の名前の位置にその値を入れます。これで全員に自分の名前で始まるメッセージが届き、残りの本文は共通のままです。</p>
+      <ol><li>アクションの検索に「詳細」と入力し、連絡先の詳細を取得するアクションを「メッセージを送信」の上に追加します。</li><li>「繰り返し項目」から「名」を取得するよう設定します。</li><li>「メッセージを送信」に「こんにちは、」と書き、取得した変数を入れます。</li></ol>
+      <p>名が登録されていない連絡先には、「こんにちは、」の後が空のメッセージが届きます。実行前にリストを確認してください。</p>
+    </section>
+
+    <section>
+      <h2>ショートカットでグループチャットができてしまう理由</h2>
+      <p>1つの「メッセージを送信」の宛先欄に全員を入れると、メッセージAppは複数の人宛てに書いたメッセージとして扱い、グループを作ります。別々に送れるのは、宛先が「繰り返し項目」になっている繰り返しだけです。iMessageとSMSのどちらで届くかは、ショートカットではなくメッセージAppが決めます。</p>
+      <p>ショートカットを開いて「メッセージを送信」を確認してください。宛先に「繰り返し項目」ではなく名前が並んでいたら、そのアクションを繰り返しの中に移し、宛先を変えます。</p>
+    </section>
+
+    <section>
+      <h2>ショートカットの一斉送信でできないこと</h2>
+      <p>ショートカットは送るだけで、記録は残りません。送る前に一人ごとの最終的な本文は見られず、誰に届いたかの一覧もありません。途中で止まったら、どこまで送れたかを自分で探すことになります。宛先リストはショートカットの中にあるので、リストを変えるにはショートカットを編集します。</p>
+      <p>毎週送る5〜10人ならこれで十分です。顧客リスト、チーム、教会の集まりなどでは、こうした穴が手間になってきます。</p>
+    </section>
+
+    <section>
+      <h2>同じ仕組みの一斉送信アプリ</h2>
+      <p>Sendrは、一人に1通という同じ仕組みで作った私たちのiPhoneアプリです。名前の位置に{first_name}を入れて本文を一度書き、連絡先か保存したグループを選び、確認して送信画面で1通ずつ確認します。メッセージは今までどおりメッセージAppを通じて、自分の番号から一人ずつ届きます。</p>
+      <p>1件ずつ送信は無料で、Sendrが一人ごとにメッセージ画面を開き、送信は自分でタップします。Proの自動で送信は、Sendrのショートカットを一度入れておけば、iPhoneのロックが解除されている間、2〜5秒のランダムな間隔でリストを順に送ります。送信後は送れた人と送れなかった人が分かり、残りに送信で残りの人に続けて送れます。連絡先は連絡先Appか CSVファイルから取り込めます。Proは米国価格で1週間の無料トライアル付き年額$59.99、または週額$5.99です。</p>
+    </section>
+
+    <p class="checked">Appleのショートカット ユーザガイドをもとに、2026年11月に確認しました。</p>
+
+    <section class="faq">
+      <h2>よくある質問</h2>
+      <details>
+        <summary>ショートカットで複数の人に別々にメッセージを送れますか？</summary>
+        <p>はい。「メッセージを送信」を「各項目を繰り返す」の中に入れ、宛先を「繰り返し項目」にします。連絡先ごとに1通ずつ送られ、宛先同士は見えません。</p>
+      </details>
+      <details>
+        <summary>ショートカットで一斉送信を予約できますか？</summary>
+        <p>はい。決まった時刻にショートカットを実行する個人用オートメーションを作ります。iOS 18では「実行の前に尋ねる」をオフにすると、タップなしで実行されます。その後のiOSでは設定の場所が変わったので、オートメーションの設定を確認してください。</p>
+      </details>
+      <details>
+        <summary>ショートカットの一斉送信はiMessageですか、SMSですか？</summary>
+        <p>手で入力して送るときと同じく、メッセージAppが決めます。iMessageを使う人には青いメッセージ、それ以外の人には自分の番号からSMSが届きます。</p>
+      </details>
+      <details>
+        <summary>ショートカットで何人まで送れますか？</summary>
+        <p>Appleは上限を公開していません。リストが長いと時間がかかり、SMSはいつもどおり料金プランの対象です。短いテスト用リストから始め、うまくいったら増やしてください。</p>
+      </details>
+    </section>
+
+    <section class="more">
+      <h2>ガイド</h2>
+      <ul class="guides">
+      <li><a href="/ja/iphone-sms-issei-soshin/">iPhoneでグループを作らずにSMSを一斉送信する方法</a><p>iPhoneでグループを作らずに多くの人へ送る3つの方法を説明します。メッセージの設定、ショートカットの繰り返し、一斉送信アプリです。</p></li>
+      <li><a href="/ja/shortmail-reibun/">ショートメール 例文25選: ビジネスでそのまま使えるSMSの文面</a><p>ショートメールの例文25選。予約の確認、フォロー、お知らせ、ご案内、口コミやお支払いのお願いに使えるSMSテンプレートと、グループを作らず一人ずつ送る方法。</p></li>
+      <li><a href="/ja/bcc-text-daitai-apuri/">BCC Textの代わりになるiPhoneの一斉送信アプリ7選【2026年】</a><p>自分の番号から1人ずつ別々に送れる、BCC Textの代わりになるiPhoneの一斉送信アプリ7つ。無料版、評価、日本語対応、WhatsAppと写真を比べました。</p></li>
+      </ul>
+    </section>
+
+    <section class="bottom">
+      <div class="bubble tail">
+        <h2>書くのは1回。届くのは、一人ひとりへのメッセージ。</h2>
+        <p class="cta-wrap"><a class="cta" href="https://apps.apple.com/app/id6795597851" rel="noopener">App Storeでダウンロード</a></p>
+        <p class="cta-note">iPhone向け無料ダウンロード、iOS 18以降</p>
+      </div>
+    </section>
+  </article>
+  </main>
+
+  <footer>
+    <p class="links"><a href="/ja/guides/">ガイド</a> <a href="/support/">サポート</a> <a href="/privacy/">プライバシー</a> <a href="/terms/">利用規約</a></p>
+    <p>© 2026 buildFor</p>
+  </footer>
+</body>
+</html>

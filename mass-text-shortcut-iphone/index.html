@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mass Text Shortcut for iPhone: Build It Step by Step</title>
+  <meta name="description" content="Build a mass text shortcut on iPhone that sends each contact a separate message, adds their first name and never starts a group chat.">
+  <link rel="canonical" href="https://sendrgroupsms.app/mass-text-shortcut-iphone/">
+  <link rel="alternate" hreflang="en" href="https://sendrgroupsms.app/mass-text-shortcut-iphone/">
+  <link rel="alternate" hreflang="ko" href="https://sendrgroupsms.app/ko/aipon-danchemunja-danchugeo/">
+  <link rel="alternate" hreflang="ru" href="https://sendrgroupsms.app/ru/komanda-iphone-dlya-rassylki-sms/">
+  <link rel="alternate" hreflang="fr" href="https://sendrgroupsms.app/fr/raccourci-iphone-sms-plusieurs-personnes/">
+  <link rel="alternate" hreflang="pt-BR" href="https://sendrgroupsms.app/pt-br/atalho-iphone-mensagem-varios-contatos/">
+  <link rel="alternate" hreflang="es" href="https://sendrgroupsms.app/es/atajo-iphone-mensaje-varios-contactos/">
+  <link rel="alternate" hreflang="ja" href="https://sendrgroupsms.app/ja/iphone-shortcut-issei-soushin/">
+  <link rel="alternate" hreflang="x-default" href="https://sendrgroupsms.app/mass-text-shortcut-iphone/">
+  <meta name="apple-itunes-app" content="app-id=6795597851">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Sendr">
+  <meta property="og:title" content="Mass Text Shortcut for iPhone: Build It Step by Step">
+  <meta property="og:description" content="Build a mass text shortcut on iPhone that sends each contact a separate message, adds their first name and never starts a group chat.">
+  <meta property="og:url" content="https://sendrgroupsms.app/mass-text-shortcut-iphone/">
+  <meta property="og:image" content="https://sendrgroupsms.app/img/en/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#1f5cf2">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/css/style.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How to build a mass text shortcut on iPhone",
+  "description": "Build a mass text shortcut on iPhone that sends each contact a separate message, adds their first name and never starts a group chat.",
+  "inLanguage": "en",
+  "datePublished": "2026-11-29",
+  "dateModified": "2026-11-29",
+  "url": "https://sendrgroupsms.app/mass-text-shortcut-iphone/",
+  "author": {
+    "@type": "Organization",
+    "name": "Sendr",
+    "url": "https://sendrgroupsms.app/"
+  }
+}
+</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can a shortcut send a text to multiple people separately?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Put Send Message inside Repeat with Each and set the recipient to Repeat Item. The shortcut then sends one text per contact, and nobody sees the other recipients."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I schedule a mass text with Shortcuts?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, with a personal automation that runs the shortcut at a time of day. On iOS 18, turn off Ask Before Running so it runs without a tap. Later iOS versions moved these options, so look in the automation's settings."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does a mass text shortcut send iMessage or SMS?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Messages decides, the same as when you type a text by hand. People on iMessage get a blue message, others get SMS from your number."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many people can a mass text shortcut handle?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Apple doesn't publish a limit. Long lists take a while, and every text counts against your plan as usual. Start with a short test list and grow it once it works."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="/"><img src="/img/icon.webp" alt="" width="32" height="32">Sendr</a>
+    <nav class="top-nav" aria-label="Guides"><a href="/guides/">Guides</a><a href="/support/">Support</a></nav>
+    <nav class="langs" aria-label="Language"><a href="/mass-text-shortcut-iphone/" aria-current="page" hreflang="en" title="English">EN</a> <a href="/ko/aipon-danchemunja-danchugeo/" hreflang="ko" title="한국어">한국어</a> <a href="/ru/komanda-iphone-dlya-rassylki-sms/" hreflang="ru" title="Русский">RU</a> <a href="/fr/raccourci-iphone-sms-plusieurs-personnes/" hreflang="fr" title="Français">FR</a> <a href="/pt-br/atalho-iphone-mensagem-varios-contatos/" hreflang="pt-BR" title="Português (Brasil)">PT</a> <a href="/es/atajo-iphone-mensaje-varios-contactos/" hreflang="es" title="Español">ES</a> <a href="/ja/iphone-shortcut-issei-soushin/" hreflang="ja" title="日本語">日本語</a></nav>
+  </header>
+
+  <main class="article">
+  <article>
+    <h1>How to build a mass text shortcut on iPhone</h1>
+
+    <p class="lead">A mass text shortcut on iPhone is a Shortcuts loop: pick your contacts, add Repeat with Each, and put Send Message inside it with Repeat Item as the recipient. Each person gets a separate text from your own number, nobody sees the others, and no group chat is created. It takes about five minutes to build.</p>
+
+    <p class="note">We make Sendr, the app in the last section. The shortcut itself needs only the Shortcuts app that comes with every iPhone.</p>
+
+    <div class="table"><table>
+      <thead><tr><th scope="col">Setup</th><th scope="col">Name in each text</th><th scope="col">Who taps Send</th><th scope="col">Best for</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Send Message with all contacts</th><td>No</td><td>You, once</td><td>Nothing: it starts a group chat</td></tr>
+        <tr><th scope="row">Loop, Show When Run on</th><td>If you add it</td><td>You, for each person</td><td>A first test</td></tr>
+        <tr><th scope="row">Loop, Show When Run off</th><td>If you add it</td><td>Nobody</td><td>A short list you text often</td></tr>
+        <tr><th scope="row">Mass text app</th><td>Yes</td><td>Depends on the mode</td><td>Long lists, groups, a report</td></tr>
+      </tbody>
+    </table></div>
+
+    <section>
+      <h2>How to make a mass text shortcut on iPhone</h2>
+      <p>Open Shortcuts, add the contacts, wrap Send Message in Repeat with Each and set the recipient to Repeat Item. The loop is the whole trick: it runs Send Message once per contact, so each person gets their own text instead of a group thread. Test it on yourself and one friend first.</p>
+      <ol><li>Open Shortcuts and tap the Add button to start a New Shortcut.</li><li>Tap Add Action, search for Contacts and pick your recipients.</li><li>Add Repeat with Each. It takes the contacts from the step above.</li><li>Inside the loop, add Send Message. Type your text and set the recipient to Repeat Item.</li><li>Open the options of Send Message and turn off Show When Run.</li><li>Tap Done and run the shortcut. Allow it to send messages when iOS asks.</li></ol>
+      <p>With Show When Run on, a message sheet opens for each person and you tap Send yourself. It is slower, but you see every text before it goes.</p>
+    </section>
+
+    <section>
+      <h2>How to add each person&#x27;s first name</h2>
+      <p>Put Get Details of Contacts inside the loop, before Send Message, and choose First Name. Then insert that detail into the text of Send Message where the name goes. Every person now gets a message that starts with their own name, and the rest of the text stays the same.</p>
+      <ol><li>Inside the loop, add Get Details of Contacts above Send Message.</li><li>Set it to get First Name from Repeat Item.</li><li>In Send Message, type Hi, then insert the Details of Contacts variable.</li></ol>
+      <p>Contacts saved without a first name get a text that starts with Hi and nothing after it. Check your list before you run the shortcut.</p>
+    </section>
+
+    <section>
+      <h2>Why your shortcut starts a group chat</h2>
+      <p>If you put every contact into the recipient field of a single Send Message, Messages treats it like a text typed to several people and starts a group. Only the loop with Repeat Item as the recipient sends separate texts. Whether each one goes as iMessage or SMS is decided by Messages, not by the shortcut.</p>
+      <p>Open the shortcut and look at Send Message. If its recipient lists names instead of Repeat Item, move it inside Repeat with Each and change the recipient.</p>
+    </section>
+
+    <section>
+      <h2>What a Shortcuts mass text can&#x27;t do</h2>
+      <p>A shortcut sends, but it keeps no record. You don&#x27;t see the final text for each person before it goes, and there is no list of who got it. If the run stops halfway, you have to work out yourself where it ended. The recipient list lives inside the shortcut, so changing it means editing the shortcut.</p>
+      <p>For five or ten people you text every week, that is fine. For a client list, a team or a church group, these gaps start to cost time.</p>
+    </section>
+
+    <section>
+      <h2>A mass text app that uses the same idea</h2>
+      <p>Sendr is our iPhone app built around the same one-message-per-person loop. You write one text with {first_name} where the name goes, pick contacts or a saved group, and check every message on the Review &amp; Send screen. Each person still gets a separate text from your own number through Messages.</p>
+      <p>Send One by One is free: Sendr opens a message for each person and you tap Send. With Pro, Send Automatically goes through the list for you after a one-time install of the Sendr shortcut, with a random 2 to 5 second pause between messages, as long as your iPhone stays unlocked. After the run you see who was sent and who wasn&#x27;t, and Send to Remaining picks up the rest. Contacts come from your address book or a CSV file. Pro costs $59.99 a year with a one-week free trial, or $5.99 a week.</p>
+    </section>
+
+    <p class="checked">Based on Apple&#x27;s Shortcuts User Guide, checked November 2026.</p>
+
+    <section class="faq">
+      <h2>Questions</h2>
+      <details>
+        <summary>Can a shortcut send a text to multiple people separately?</summary>
+        <p>Yes. Put Send Message inside Repeat with Each and set the recipient to Repeat Item. The shortcut then sends one text per contact, and nobody sees the other recipients.</p>
+      </details>
+      <details>
+        <summary>Can I schedule a mass text with Shortcuts?</summary>
+        <p>Yes, with a personal automation that runs the shortcut at a time of day. On iOS 18, turn off Ask Before Running so it runs without a tap. Later iOS versions moved these options, so look in the automation&#x27;s settings.</p>
+      </details>
+      <details>
+        <summary>Does a mass text shortcut send iMessage or SMS?</summary>
+        <p>Messages decides, the same as when you type a text by hand. People on iMessage get a blue message, others get SMS from your number.</p>
+      </details>
+      <details>
+        <summary>How many people can a mass text shortcut handle?</summary>
+        <p>Apple doesn&#x27;t publish a limit. Long lists take a while, and every text counts against your plan as usual. Start with a short test list and grow it once it works.</p>
+      </details>
+    </section>
+
+    <section class="more">
+      <h2>Guides</h2>
+      <ul class="guides">
+      <li><a href="/how-to-send-mass-text-iphone/">How to send a mass text on iPhone without a group chat</a><p>Three ways to send one text to many people on iPhone without a group chat: Messages settings, a Shortcuts loop, or a mass text app.</p></li>
+      <li><a href="/text-message-templates/">Text message templates: 25 texts to copy for reminders, follow-ups and updates</a><p>25 text message templates for reminders, follow-ups, updates, invitations and review requests, plus how to send one to a whole list without a group chat.</p></li>
+      <li><a href="/bcc-text-app-alternatives/">BCC Text app alternatives: 7 mass text apps for iPhone in 2026</a><p>7 BCC Text alternatives for iPhone that text each person separately from your own number: free versions, ratings, languages, WhatsApp and photos.</p></li>
+      </ul>
+    </section>
+
+    <section class="bottom">
+      <div class="bubble tail">
+        <h2>Write it once. Everyone gets their own message.</h2>
+        <p class="cta-wrap"><a class="cta" href="https://apps.apple.com/app/id6795597851" rel="noopener">Download on the App Store</a></p>
+        <p class="cta-note">Free download for iPhone, iOS 18 or later</p>
+      </div>
+    </section>
+  </article>
+  </main>
+
+  <footer>
+    <p class="links"><a href="/guides/">Guides</a> <a href="/support/">Support</a> <a href="/privacy/">Privacy</a> <a href="/terms/">Terms</a></p>
+    <p>© 2026 buildFor</p>
+  </footer>
+</body>
+</html>
