@@ -140,6 +140,8 @@ main > .know { max-width: none; background: var(--tint); }
 .article section p, .article section ol { margin-top: 12px; }
 .article section ol { padding-left: 1.3em; }
 .article section li { margin-bottom: 6px; }
+.article section img { display: block; max-width: min(100%, 560px); height: auto; margin: 20px auto 0; border-radius: 22px; }
+.article section img[src*="shot-"] { max-width: 260px; }
 .article .checked { margin-top: 32px; color: var(--muted); font-size: .92rem; }
 .article .bottom { padding: 8px 0 0; margin-top: 44px; }
 .article .more { margin-top: 44px; }
